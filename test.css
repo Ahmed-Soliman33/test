@@ -1,0 +1,782 @@
+/* ============ Hero Slider ============ */
+
+.s-block--hero-slider {
+  width: 100% !important;
+  min-height: 700px;
+  background: #b2b2b2;
+  padding: 40px 0 !important;
+  margin-bottom: 50px !important;
+  /* border: 1px solid red; */
+  border-radius: 80px;
+}
+
+.s-block--hero-slider .s-slider-block__title,
+.s-block--hero-slider > salla-slider {
+  display: none !important;
+}
+
+.bk-slider {
+  position: relative;
+  width: 100vw;
+  max-width: 1300px;
+  overflow: hidden;
+  min-height: 700px;
+  padding: 10px 10px;
+  margin: 0 auto;
+  /* border: 1px solid green; */
+}
+
+.hero-swiper {
+  width: 90% !important;
+  height: 200px !important;
+  margin: 0 auto;
+  overflow: visible !important;
+  position: relative;
+  /* border: 1px solid blue; */
+}
+
+.hero-swiper .swiper-wrapper {
+  position: relative;
+}
+
+.hero-swiper .swiper-slide {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  border-radius: 25px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #fff;
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hero-swiper .swiper-slide::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  transition: all 0.4s ease;
+}
+
+.hero-swiper .swiper-slide-active::before {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.bk-slider .navigations-actions {
+  position: absolute;
+  min-width: 100px;
+  z-index: 20 !important;
+  top: 80% !important;
+  left: 50% !important;
+  transform: translate(-20%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.bk-slider .navigations-actions .swiper-button-prev,
+.bk-slider .navigations-actions .swiper-button-next {
+  color: #7f7f7f !important;
+  width: 15px !important;
+  height: 15px !important;
+  transition: all 0.3s ease;
+}
+
+.bk-slider .navigations-actions .swiper-button-prev i,
+.bk-slider .navigations-actions .swiper-button-next i {
+  font-size: 20px;
+}
+
+.bk-slider .navigations-actions .swiper-button-prev {
+  left: calc(50% - 120px) !important;
+}
+
+.bk-slider .navigations-actions .swiper-button-next {
+  right: calc(50% - 120px) !important;
+}
+
+.bk-slider .navigations-actions .swiper-button-prev:hover,
+.bk-slider .navigations-actions .swiper-button-next:hover {
+  transform: scale(1.1);
+}
+
+.bk-slider .navigations-actions .swiper-button-prev::after,
+.bk-slider .navigations-actions .swiper-button-next::after {
+  display: none !important;
+  content: "" !important;
+}
+
+.bk-slider .navigations-actions .swiper-pagination {
+  position: relative !important;
+  bottom: 0 !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.bk-slider .swiper-pagination-bullet {
+  width: 10px !important;
+  height: 10px !important;
+  text-align: center;
+  opacity: 1 !important;
+  background: #949496 !important;
+  backdrop-filter: blur(10px);
+  border: 2px solid #949496 !important;
+  margin: 0 !important;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 50%;
+}
+
+.bk-slider .swiper-pagination-bullet:hover {
+  background: #2064cb !important;
+  border: 2px soclid #2064cb;
+  transform: scale(1.2);
+}
+
+.bk-slider .swiper-pagination-bullet-active {
+  color: transparent !important;
+  background: #2064cb !important;
+  border-color: #2064cb !important;
+  transform: scale(1.2) !important;
+  width: 10px !important;
+  height: 10px !important;
+}
+
+/* ============ Categories Slider ============ */
+.s-block--categories .s-slider-block__title {
+  display: none !important;
+}
+
+.s-block--categories,
+.s-block--categories .s-slider-container,
+.s-block--categories .s-slider-swiper-wrapper .swiper-slide {
+  overflow: visible;
+}
+
+.s-block--categories .s-slider-swiper-wrapper {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.s-block--categories .s-slider-swiper-wrapper .swiper-slide a {
+  border: none;
+}
+
+.s-block--categories .s-slider-swiper-wrapper .swiper-slide a:hover {
+  transform: translateY(-12px);
+}
+
+/* ============ Logos Slider ============ */
+
+.s-block--logos-slider .container .s-block__title .right-side h2 {
+  font-size: 1.525rem;
+  color: #4e4e4e;
+}
+
+.s-block--logos-slider .container .s-block__title a.s-block__display-all {
+  color: #2064cb !important;
+  text-decoration: underline;
+  font-size: 0.975rem;
+}
+
+.s-block__title_link--wrapper {
+  color: #266dd8 !important;
+  font-size: 1.175rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.s-block--logos-slider .container div.grid {
+  gap: 1.5rem;
+}
+
+.s-block--logos-slider .container div.grid a.brand-item,
+.s-block--logos-slider {
+  background-color: transparent;
+}
+
+.s-block--logos-slider .container .divider-line {
+  border: none;
+  height: 2px;
+  margin-bottom: 20px;
+
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    #4e4e4e81 65%,
+    transparent 100%
+  );
+  border-radius: 100%;
+  opacity: 0.8;
+}
+
+/* ============= Best Offers Sliders ================*/
+/* Container Styling */
+#custom-combined-section {
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: 3rem 1rem !important;
+}
+
+/* Banner Grid */
+#custom-combined-section .s-block--banners .grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 2rem !important;
+  margin-bottom: 3rem !important;
+}
+
+/* Banner Cards */
+#custom-combined-section .banner-entry {
+  position: relative !important;
+  border-radius: 45px !important;
+  overflow: hidden !important;
+  height: 280px !important;
+  background-size: cover !important;
+  background-position: center !important;
+  display: block !important;
+  transition: transform 0.3s ease !important;
+}
+
+#custom-combined-section .banner-entry:hover {
+  transform: scale(1.02) !important;
+}
+
+#custom-combined-section .banner-entry::before {
+  content: "" !important;
+  position: absolute !important;
+  bottom: 0 !important;
+  right: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 30% !important;
+  background: transparent !important;
+  opacity: 0 !important;
+  transition: opacity 0.4s ease !important;
+  z-index: 1 !important;
+}
+
+#custom-combined-section .banner-entry:hover::before {
+  opacity: 1 !important;
+}
+
+#custom-combined-section .banner-entry__text {
+  position: absolute !important;
+  bottom: 0 !important;
+  right: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 30% !important;
+  color: white !important;
+  z-index: 2 !important;
+  padding: 0.2rem 2rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  backdrop-filter: blur(0px) !important;
+  background: transparent !important;
+  opacity: 0 !important;
+  transition: all 0.4s ease !important;
+  text-align: right !important;
+}
+
+#custom-combined-section .banner-entry:hover .banner-entry__text {
+  backdrop-filter: blur(16px) !important;
+  background: rgba(0, 0, 0, 0.35) !important;
+  opacity: 1 !important;
+}
+
+#custom-combined-section .banner__title {
+  font-size: 1.1rem !important;
+  font-weight: 700 !important;
+  margin-bottom: 0.5rem !important;
+  line-height: 0.95 !important;
+  color: white !important;
+  transform: translateY(10px) !important;
+  transition: transform 0.4s ease 0.1s !important;
+}
+
+#custom-combined-section .banner-entry:hover .banner__title {
+  transform: translateY(0) !important;
+}
+
+#custom-combined-section .banner__description {
+  text-align: right !important;
+  font-size: 0.85rem !important;
+  line-height: 1.2 !important;
+  color: rgba(255, 255, 255, 0.95) !important;
+  transform: translateY(10px) !important;
+  transition: transform 0.4s ease 0.15s !important;
+}
+
+#custom-combined-section .banner-entry:hover .banner__description {
+  transform: translateY(0) !important;
+}
+
+/* Slider Title */
+#custom-combined-section .s-slider-block__title {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  margin-bottom: 2rem !important;
+  margin-top: 2rem !important;
+}
+
+#custom-combined-section .s-slider-block__title-left {
+  display: none !important;
+}
+
+#custom-combined-section .s-slider-block__title-right {
+  border: 1.2px solid transparent !important;
+  border-radius: 8px !important;
+  padding: 6px 12px !important;
+  width: fit-content !important;
+  background-image: linear-gradient(#fff, #fff),
+    linear-gradient(to top, #3d79d3 0%, rgba(206, 206, 206, 0.4) 100%) !important;
+  background-origin: border-box !important;
+  background-clip: padding-box, border-box !important;
+  box-shadow: 0px 4px 10px rgba(32, 100, 203, 0.1) !important;
+}
+
+#custom-combined-section .s-slider-block__title-right h2 {
+  font-size: 2.1rem !important;
+  font-weight: 700 !important;
+  color: #3f3f3f !important;
+  margin: 0 !important;
+}
+
+/* Product Cards */
+#custom-combined-section custom-salla-product-card {
+  background: white !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  transition: all 0.3s ease !important;
+  border: 1px solid #f0f0f0 !important;
+  display: block !important;
+  height: 100% !important;
+}
+
+#custom-combined-section custom-salla-product-card:hover {
+  transform: translateY(-8px) !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1) !important;
+  border-color: #e8e8e8 !important;
+}
+
+#custom-combined-section .s-product-card-image {
+  position: relative !important;
+  padding-top: 100% !important;
+  overflow: hidden !important;
+  background: #fafafa !important;
+}
+
+#custom-combined-section .s-product-card-image img {
+  position: absolute !important;
+  top: 50% !important;
+  right: 50% !important;
+  transform: translate(50%, -50%) !important;
+  width: 85% !important;
+  height: 85% !important;
+  object-fit: contain !important;
+  padding: 1.5rem !important;
+}
+
+/* ====================================================
+   Custom Card Design (Match Reference Image)
+   ==================================================== */
+
+custom-salla-product-card {
+  background-color: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05) !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+custom-salla-product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* 2. تنسيق الصورة */
+custom-salla-product-card .s-product-card-image {
+  height: 180px !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+custom-salla-product-card .s-product-card-promotion-title {
+  background-color: #ff3300 !important;
+  color: #fff !important;
+  font-size: 12px !important;
+  font-weight: bold !important;
+  padding: 4px 12px !important;
+  border-radius: 0 8px 8px 0 !important;
+  top: 20px !important;
+  right: auto !important;
+  left: 2px !important;
+}
+
+custom-salla-product-card .s-product-card-wishlist-btn {
+  display: none !important;
+}
+
+/* 5. العنوان */
+custom-salla-product-card .s-product-card-content-title a {
+  color: #333 !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+  margin-bottom: 8px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* 6. السعر (الترتيب واللون) */
+custom-salla-product-card .s-product-card-content-sub {
+  flex-direction: row-reverse !important;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+custom-salla-product-card .s-product-card-sale-price {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-weight: bold !important;
+}
+
+/* السعر الحالي (كبير) */
+custom-salla-product-card .s-product-card-sale-price h4,
+custom-salla-product-card .s-product-card-price {
+  color: #333 !important;
+  font-size: 20px !important;
+}
+custom-salla-product-card .s-product-card-sale-price h4 .sar {
+  color: #333 !important;
+  font-size: 17px !important;
+  font-weight: normal !important;
+}
+
+custom-salla-product-card .s-product-card-sale-price span {
+  color: #ca1800 !important;
+  text-decoration: line-through;
+  font-size: 15px !important;
+}
+
+custom-salla-product-card .s-product-card-sale-price span .sar {
+  display: inline-block !important;
+  color: #ca1800 !important;
+  text-decoration: line-through;
+  font-size: 15px !important;
+  font-weight: normal !important;
+}
+
+/* 7. زر "أضف للسلة" (الأزرق الكبير) */
+custom-salla-product-card .s-product-card-content-footer {
+  margin-top: auto; /* يزق الزرار لتحت خالص */
+}
+
+custom-salla-product-card salla-add-product-button .s-button-element {
+  background-color: #154f90 !important; /* اللون الأزرق الغامق */
+  color: #fff !important;
+  border: none !important;
+  border-radius: 50px !important; /* شكل الكبسولة */
+  width: 100% !important;
+  padding: 10px 0 !important;
+  font-weight: bold !important;
+  font-size: 15px !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+custom-salla-product-card salla-add-product-button .s-button-element:hover {
+  background-color: #0f3c70 !important; /* أغمق سنة عند اللمس */
+}
+
+/* أيقونة السلة جوه الزرار */
+custom-salla-product-card salla-add-product-button i {
+  color: #fff !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #custom-combined-section .s-block--banners .grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  #custom-combined-section .banner-entry {
+    height: 220px !important;
+  }
+
+  #custom-combined-section .banner-entry__text {
+    padding: 1rem 1.5rem !important;
+  }
+
+  #custom-combined-section .banner__title {
+    font-size: 1.25rem !important;
+  }
+
+  #custom-combined-section .banner__description {
+    font-size: 0.9rem !important;
+  }
+
+  #custom-combined-section .s-slider-block__title-right h2 {
+    font-size: 1.5rem !important;
+  }
+}
+
+/* Hide Original Section */
+#best-offers-4-slider {
+  display: none !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #custom-combined-section .s-block--banners .grid.md\:grid-cols-2 {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  #custom-combined-section .banner-entry.lazy.has-overlay.h-lg-banner {
+    height: 220px !important;
+  }
+
+  #custom-combined-section
+    .banner-entry
+    article.banner-entry__text.text-with-border {
+    padding: 1rem 1.5rem !important;
+  }
+
+  #custom-combined-section
+    .banner-entry
+    article.banner-entry__text
+    h3.banner__title {
+    font-size: 1.25rem !important;
+  }
+
+  #custom-combined-section
+    .banner-entry
+    article.banner-entry__text
+    p.banner__description {
+    font-size: 0.9rem !important;
+  }
+
+  #custom-combined-section .s-slider-block__title-right h2 {
+    font-size: 1.5rem !important;
+  }
+}
+
+/* ============ Responsive - Tablet ============ */
+@media (max-width: 1024px) {
+  .hero-swiper {
+    width: 650px !important;
+    height: 350px !important;
+  }
+
+  .hero-swiper .swiper-button-prev {
+    left: -60px !important;
+  }
+
+  .hero-swiper .swiper-button-next {
+    right: -60px !important;
+  }
+
+  .slide-content h2 {
+    font-size: 28px !important;
+  }
+
+  .slide-content p {
+    font-size: 16px !important;
+  }
+
+  .hero-swiper .swiper-button-prev,
+  .hero-swiper .swiper-button-next {
+    bottom: -80px !important;
+  }
+
+  .hero-swiper .swiper-button-prev {
+    left: calc(50% - 100px) !important;
+  }
+
+  .hero-swiper .swiper-button-next {
+    right: calc(50% - 100px) !important;
+  }
+  .s-block--categories,
+  .s-block--categories .s-slider-container,
+  .s-block--categories .s-slider-swiper-wrapper .swiper-slide {
+    overflow: hidden;
+  }
+  .s-block--categories .s-slider-swiper-wrapper {
+    background-color: transparent !important;
+  }
+}
+
+/* ============ Responsive - Mobile ============ */
+@media (max-width: 768px) {
+  .s-block--hero-slider {
+    padding: 50px 0 !important;
+  }
+
+  .bk-slider {
+    padding: 30px 0 120px;
+  }
+
+  .hero-swiper {
+    width: 90vw !important;
+    height: 320px !important;
+  }
+
+  .hero-swiper .swiper-button-prev,
+  .hero-swiper .swiper-button-next {
+    width: 45px !important;
+    height: 45px !important;
+    bottom: -90px !important;
+  }
+
+  .hero-swiper .swiper-button-prev {
+    left: calc(50% - 80px) !important;
+  }
+
+  .hero-swiper .swiper-button-next {
+    right: calc(50% - 80px) !important;
+  }
+
+  .hero-swiper .swiper-button-prev::after,
+  .hero-swiper .swiper-button-next::after {
+    font-size: 18px !important;
+  }
+
+  .bk-slider .swiper-pagination-bullet {
+    width: 10px !important;
+    height: 10px !important;
+  }
+
+  .bk-slider .swiper-pagination-bullet-active {
+    width: 12px !important;
+    height: 12px !important;
+  }
+
+  .slide-content {
+    padding: 25px;
+  }
+
+  .slide-content h2 {
+    font-size: 24px !important;
+  }
+
+  .slide-content p {
+    font-size: 15px !important;
+  }
+
+  .s-block--categories,
+  .s-block--categories .s-slider-container,
+  .s-block--categories .s-slider-swiper-wrapper .swiper-slide {
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-swiper {
+    width: 92vw !important;
+    height: 280px !important;
+  }
+
+  .slide-content {
+    padding: 20px;
+  }
+
+  .slide-content h2 {
+    font-size: 20px !important;
+  }
+
+  .slide-content p {
+    font-size: 14px !important;
+  }
+  .hero-swiper .swiper-button-prev {
+    left: calc(50% - 70px) !important;
+  }
+
+  .hero-swiper .swiper-button-next {
+    right: calc(50% - 70px) !important;
+  }
+
+  .s-block--categories,
+  .s-block--categories .s-slider-container,
+  .s-block--categories .s-slider-swiper-wrapper .swiper-slide {
+    overflow: hidden;
+  }
+}
+
+/* ============ WhatsApp Button ============ */
+.whatsapp-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background-color: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+  z-index: 1000;
+  animation: pulse 1.5s infinite;
+}
+
+.whatsapp-button:hover {
+  transform: scale(1.1);
+}
+
+.whatsapp-button img {
+  width: 35px;
+  height: 35px;
+}
+
+@media (max-width: 768px) {
+  .whatsapp-button {
+    bottom: 109px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .whatsapp-button img {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
